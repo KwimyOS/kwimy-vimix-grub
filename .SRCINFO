@@ -1,0 +1,9 @@
+pkgbase = kwimy-vimix-grub
+	pkgdesc = Vimix inspired GRUB theme for Kwimy Linux
+	pkgver = 0.0.1
+	pkgrel = 1
+	url = https://github.com/kwimy-os
+	arch = any
+	license = custom
+
+pkgname = kwimy-vimix-grub
